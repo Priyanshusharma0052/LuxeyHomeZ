@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { artSvg } from '@/lib/art';
-import { PROJECTS, SERVICES, PHOTO, priceOf, sizeOf } from '@/lib/data';
+import { PROJECTS, SERVICES, PHOTO, SERVICE_PHOTO, priceOf, sizeOf } from '@/lib/data';
 import { Heart } from './Saved';
 import Reveal from './Reveal';
 
@@ -24,13 +24,13 @@ export function Card({ p }) {
   );
 }
 export const ProjectTiles = () => (
-  <div className="tiles">{PROJECTS.map((p, i) => (
-    <Reveal key={p.name}><Link className="tile" href={`/projects/${i + 1}/`}><Art type={p.type} /><h3>{p.name}</h3><p>{p.place}. {p.status}.</p></Link></Reveal>
+  <div className="projectGrid">{PROJECTS.map((p, i) => (
+    <Reveal key={p.name}><Link className="projectCard" href={`/projects/${i + 1}/`}><Art type={p.type} alt={p.name} /><div className="cardCopy"><span className="cardKicker">{p.status}</span><h3>{p.name}</h3><p>{p.text}</p><span className="arrowLink">Explore project <span>↗</span></span></div></Link></Reveal>
   ))}</div>
 );
 export const ServiceTiles = () => (
-  <div className="tiles">{SERVICES.map(([slug, name, text]) => (
-    <Reveal key={slug}><Link className="tile" href={`/services/${slug}/`}><h3>{name}</h3><p>{text}</p></Link></Reveal>
+  <div className="serviceGrid">{SERVICES.map(([slug, name, text], i) => (
+    <Reveal key={slug}><Link className="serviceCard" href={`/services/${slug}/`}><div className="serviceImage"><img src={SERVICE_PHOTO[slug]} alt="" loading="lazy" /><span>0{i + 1}</span></div><div className="cardCopy"><h3>{name}</h3><p>{text}</p><span className="arrowLink">See how it works <span>↗</span></span></div></Link></Reveal>
   ))}</div>
 );
 export const Crumbs = ({ items }) => (

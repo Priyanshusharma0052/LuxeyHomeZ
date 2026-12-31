@@ -7,6 +7,18 @@ export const PHOTO = {
   Commercial:'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85',
   Farm:'https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=1200&q=85'
 };
+export const SERVICE_PHOTO = {
+  buying:'https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=85',
+  selling:'https://images.unsplash.com/photo-1560185008-b033106af5c3?auto=format&fit=crop&w=900&q=85',
+  renting:'https://images.unsplash.com/photo-1554995207-c18c203602cb?auto=format&fit=crop&w=900&q=85',
+  legal:'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=85',
+  loans:'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=900&q=85',
+  management:'https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=85',
+  investment:'https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=85',
+  plots:'https://images.unsplash.com/photo-1500382017468-9049fed-7470?auto=format&fit=crop&w=900&q=85',
+  commercial:'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85',
+  visits:'https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=900&q=85'
+};
 
 export const LIST = [
  [1,'Cedar Court Residences','Flat','sale',8500000,'Rajpur Road','1,650 sq ft',3,'Unfurnished','East','A bright corner flat with two balconies and a living room that opens to the garden side.',['Covered parking','Lift and power backup','Two balconies','Security at the gate']],
