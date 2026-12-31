@@ -21,7 +21,7 @@ export default function Header() {
       <nav id="nav" className={open ? 'open' : ''}>
         <A href="/">Home</A><A href="/about/">About us</A>
         <Drop href="/properties/" label="Properties" items={[['/properties/residential/', 'Residential'], ['/properties/flats/', 'Flats'], ['/properties/villas/', 'Villas'], ['/properties/plots/', 'Plots'], ['/properties/commercial/', 'Commercial'], ['/properties/farm/', 'Agricultural']]} />
-        <Drop href="/buy-sell/" label="Buy / Sell" items={[['/buy-sell/', 'How it works'], ['/services/', 'Services'], ['/emi/', 'EMI calculator']]} />
+        <Drop href="/buy-sell/" label="Buy / Sell" items={[['/buy-sell/', 'How it works'], ['/services/', 'Services'], ['/emi/', 'EMI calculator'], ['/faq/', 'Buyer FAQs']]} />
         <Drop href="/projects/" label="Projects" items={PROJECTS.map((p, i) => [`/projects/${i + 1}/`, p.name])} />
         <A href="/contact/">Contact</A><A href="/saved/">♥ {saved.length}</A>
       </nav>

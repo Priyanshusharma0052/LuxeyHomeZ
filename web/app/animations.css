@@ -3,6 +3,7 @@
 @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .hero h1,.hero p{animation:rise .7s ease both}
 .heroPhoto{position:relative;transition:background-position 1.2s ease}.hero:hover .heroPhoto{background-position:center 42%}.heroPhoto::after{content:'';display:block;width:90px;height:90px;border:1px solid #fff8;border-radius:50%;position:absolute;right:12%;top:24%;animation:orbit 9s linear infinite}
+.compactReview{animation:softIn 1s ease both}.compactReview .stars{animation:glow 2.5s ease-in-out infinite alternate}
 .hero p{animation-delay:.15s}.hero p.pop{animation-delay:.3s}
 .hero svg>g,.hero svg>path{animation:rise .9s ease both}
 .hero svg .win{animation:lights 1.8s .6s ease both}
@@ -20,6 +21,7 @@
 @keyframes pop{50%{transform:scale(1.35)}}
 @keyframes heroZoom{from{transform:scale(1.08);opacity:.5}to{transform:scale(1);opacity:1}}
 @keyframes orbit{0%{transform:translate(0) rotate(0deg)}50%{transform:translate(18px,12px) rotate(180deg)}100%{transform:translate(0) rotate(360deg)}}
+@keyframes softIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}@keyframes glow{from{opacity:.55;transform:scale(.98)}to{opacity:1;transform:scale(1.03)}}
 .drop>div{animation:fade .2s ease}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:760px){.numbers .wrap{grid-template-columns:1fr 1fr}.storyGrid{grid-template-columns:1fr;gap:38px}.storyImage{min-height:320px;box-shadow:12px 12px 0 #e9f0fe}.heroPhoto{height:270px}}
