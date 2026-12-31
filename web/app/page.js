@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { LIST, CATS } from '@/lib/data';
-import { Card, ProjectTiles, ServiceTiles } from '@/components/Parts';
+import { Card, CategoryTiles, ProjectTiles, ServiceTiles } from '@/components/Parts';
 import SearchForm from '@/components/SearchForm';
 import Reveal from '@/components/Reveal';
 
@@ -28,9 +28,7 @@ export default function Home() {
   </svg>
       </div>
       <div className="wrap"><SearchForm /></div>
-      <section><div className="wrap"><h2>Browse by type</h2><p className="sub">Start with the kind of property you need.</p><div className="tiles">
-        {Object.entries(CATS).map(([slug, c]) => <Reveal key={slug}><Link className="tile" href={`/properties/${slug}/`}><h3>{c[1]}</h3><p>{c[2]}</p></Link></Reveal>)}
-      </div></div></section>
+      <section><div className="wrap"><div className="sectionIntro light"><div><div className="eyebrow">Find your next address</div><h2>Browse by type</h2></div><p>From a quiet hillside villa to a high-street investment, explore a more focused way to find property in Dehradun.</p></div><CategoryTiles categories={CATS} /></div></section>
       <section className="numbers"><div className="wrap"><div><strong>177</strong><span>properties in CRM inventory</span></div><div><strong>46</strong><span>plots currently tracked</span></div><div><strong>25+</strong><span>years of local insight</span></div><div><strong>24/7</strong><span>site visit support</span></div></div></section>
       <section className="band"><div className="wrap"><h2>Featured properties</h2><p className="sub">Sample listings.</p><div className="cards">{LIST.slice(0, 3).map((p) => <Reveal key={p.id}><Card p={p} /></Reveal>)}</div><Link className="btn" href="/properties/">See all properties</Link></div></section>
       <section><div className="wrap"><h2>Projects</h2><p className="sub">Townships and launches in Dehradun.</p><ProjectTiles /></div></section>

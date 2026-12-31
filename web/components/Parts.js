@@ -5,6 +5,11 @@ import { Heart } from './Saved';
 import Reveal from './Reveal';
 
 export const Art = ({ type, alt = '' }) => <span className="photoArt"><img src={PHOTO[type] || PHOTO.Flat} alt={alt} loading="lazy" /></span>;
+export const CategoryTiles = ({ categories }) => (
+  <div className="categoryGrid">{Object.entries(categories).map(([slug, c]) => (
+    <Reveal key={slug}><Link className="categoryCard" href={`/properties/${slug}/`}><img src={PHOTO[c[0]] || PHOTO.Flat} alt="" loading="lazy" /><div className="categoryShade"></div><div className="categoryCopy"><span>Explore collection</span><h3>{c[1]}</h3><p>{c[2]}</p></div><b>↗</b></Link></Reveal>
+  ))}</div>
+);
 
 export function Card({ p }) {
   return (
