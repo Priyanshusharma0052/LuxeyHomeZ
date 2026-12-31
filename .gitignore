@@ -1,0 +1,15 @@
+.DS_Store
+
+# Local environment and build output
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+/web/out/
+
+# Runtime enquiry data
+/php/api/storage/*
+!/php/api/storage/.htaccess
+/upload/api/storage/*
+!/upload/api/storage/.htaccess

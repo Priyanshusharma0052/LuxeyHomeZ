@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0ormz212qnjec.js"
+3:"/_next/static/chunks/3g9n-k_0o3ick.js"
+4:I[368,["$2","$3"],"SavedProvider"]
+5:I[25954,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[22016,["$2","$3"],""]
+11:I[52408,["$2","$3"],"default"]
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:"$Sreact.suspense"
+:HL["/_next/static/chunks/3pi1c9fkj7rz0.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"crumbs","children":[["$","$L8",null,{"href":"/","children":"Home"}],[["$","span","Services",{"children":[" / ",["$","$L8",null,{"href":"/services/","children":"Services"}]]}],["$","span","Legal and paperwork",{"children":[" / ","Legal and paperwork"]}]]]}],["$","h2",null,{"children":"Legal and paperwork"}],["$","p",null,{"className":"sub","children":"Title checks and registration support, coordinated with qualified professionals."}],["$","div",null,{"className":"detail","children":[["$","div",null,{"children":[["$","div",null,{"className":"box","children":[["$","h3",null,{"children":"How it works"}],["$","ol",null,{"children":[["$","li","Collect the property papers",{"children":"Collect the property papers"}],["$","li","A qualified lawyer reviews the title",{"children":"A qualified lawyer reviews the title"}],["$","li","Clear any gaps",{"children":"Clear any gaps"}],["$","li","Prepare the sale deed",{"children":"Prepare the sale deed"}],["$","li","Book and attend registration",{"children":"Book and attend registration"}]]}]]}],["$","div",null,{"className":"box","children":[["$","h3",null,{"children":"Documents usually needed"}],["$","ul",null,{"children":[["$","li","Title deed and past sale deeds",{"children":"Title deed and past sale deeds"}],["$","li","Encumbrance certificate",{"children":"Encumbrance certificate"}],["$","li","Tax receipts",{"children":"Tax receipts"}]]}],["$","p",null,{"className":"meta","children":"The exact list depends on your state, lender and property."}]]}],false]}],["$","aside",null,{"children":["$","$L11","legal",{"message":"I would like help with: Legal and paperwork."}]}]]}]]}]}],["$L12"],"$L13"]}],"p":"$@14","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"slug","t":"d","k":"legal","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"services","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3pi1c9fkj7rz0.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ormz212qnjec.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":[["$","head",null,{"children":["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap","rel":"stylesheet"}]}],["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"page","children":["$","$L7",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","section",null,{"children":["$","div",null,{"className":"wrap","children":[["$","h2",null,{"children":"Page not found"}],["$","p",null,{"className":"sub","children":"That page doesn't exist."}],["$","$L8",null,{"className":"btn","href":"/","children":"Go to the home page"}]]}]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"cols","children":[["$","div","Explore",{"children":[["$","strong",null,{"children":"Explore"}],[["$","$L8","/",{"href":"/","children":"Home"}],["$","$L8","/about/",{"href":"/about/","children":"About us"}],["$","$L8","/projects/",{"href":"/projects/","children":"Projects"}],["$","$L8","/faq/",{"href":"/faq/","children":"FAQ"}]]]}],["$","div","Properties",{"children":[["$","strong",null,{"children":"Properties"}],[["$","$L8","/properties/flats/",{"href":"/properties/flats/","children":"Flats"}],["$","$L8","/properties/villas/",{"href":"/properties/villas/","children":"Villas"}],["$","$L8","/properties/plots/",{"href":"/properties/plots/","children":"Plots"}],["$","$L8","/properties/commercial/",{"href":"/properties/commercial/","children":"Commercial"}],["$","$L8","/properties/farm/",{"href":"/properties/farm/","children":"Agricultural"}]]]}],["$","div","Help",{"children":[["$","strong",null,{"children":"Help"}],[["$","$L8","/buy-sell/",{"href":"/buy-sell/","children":"Buy / Sell"}],["$","$L8","/services/",{"href":"/services/","children":"Services"}],["$","$L8","/emi/",{"href":"/emi/","children":"EMI calculator"}],["$","$L8","/contact/",{"href":"/contact/","children":"Contact"}]]]}],["$","div","Your list",{"children":[["$","strong",null,{"children":"Your list"}],[["$","$L8","/saved/",{"href":"/saved/","children":"Saved properties"}],["$","$L8","/privacy/",{"href":"/privacy/","children":"Privacy"}],["$","$L8","/terms/",{"href":"/terms/","children":"Terms"}]]]}]]}],"© 2026 LuxeyHomeZ. Property listings shown are samples."]}]}]]}]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Legal and paperwork | LuxeyHomeZ"}],["$","meta","1",{"name":"description","content":"Property to buy, sell and rent in Dehradun."}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$a"}},"u":"$@1b","b":"lWA84BB4-9kFusIUHmGJK"}
+1c:I[97367,["$2"],"OutletBoundary"]
+12:["$","script","script-0",{"src":"/_next/static/chunks/3g9n-k_0o3ick.js","async":true}]
+13:["$","$L1c",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+a:300
+1d:null
+1b:true
+a:C
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+1a:"$undefined"
+14:"$undefined"

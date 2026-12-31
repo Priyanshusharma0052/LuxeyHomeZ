@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/3pi1c9fkj7rz0.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"emi","h":96,"c":"$Q2"}]]
+0:{"b":"lWA84BB4-9kFusIUHmGJK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0ormz212qnjec.js"
+3:"/_next/static/chunks/3j1says4y6xxt.js"
+4:I[368,["$2","$3"],"SavedProvider"]
+5:I[25954,["$2"],"default"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[22016,["$2","$3"],""]
+f:I[63045,["$2","$3"],"default"]
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"$Sreact.suspense"
+:HL["/_next/static/chunks/3pi1c9fkj7rz0.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","section",null,{"className":"band","children":["$","div",null,{"className":"wrap","children":[["$","h2",null,{"children":"How we help"}],["$","p",null,{"className":"sub","children":"One team from the first call to the day you get the keys."}],["$","div",null,{"className":"tiles","children":[["$","$Lf","buying",{"children":["$","$L8",null,{"className":"tile","href":"/services/buying/","children":[["$","h3",null,{"children":"Buying"}],["$","p",null,{"children":"A shortlist matched to your budget and locality, with guided site visits."}]]}]}],["$","$Lf","selling",{"children":["$","$L8",null,{"className":"tile","href":"/services/selling/","children":[["$","h3",null,{"children":"Selling"}],["$","p",null,{"children":"Pricing advice, photography and follow-up with serious buyers."}]]}]}],["$","$Lf","renting",{"children":["$","$L8",null,{"className":"tile","href":"/services/renting/","children":[["$","h3",null,{"children":"Renting"}],["$","p",null,{"children":"Tenant and landlord matching, with help on the rent agreement."}]]}]}],["$","$Lf","legal",{"children":["$","$L8",null,{"className":"tile","href":"/services/legal/","children":[["$","h3",null,{"children":"Legal and paperwork"}],["$","p",null,{"children":"Title checks and registration support, coordinated with qualified professionals."}]]}]}],["$","$Lf","loans",{"children":["$","$L8",null,{"className":"tile","href":"/services/loans/","children":[["$","h3",null,{"children":"Home loans"}],["$","p",null,{"children":"Help comparing lenders and gathering the documents they ask for."}]]}]}],["$","$Lf","management",{"children":["$","$L8",null,{"className":"tile","href":"/services/management/","children":[["$","h3",null,{"children":"Property management"}],["$","p",null,{"children":"Upkeep and rent collection for owners who live elsewhere."}]]}]}],["$","$Lf","investment",{"children":["$","$L8",null,{"className":"tile","href":"/services/investment/","children":["$L10","$L11"]}]}],"$L12","$L13","$L14"]}]]}]}],["$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$a"}}]]
+b:[["children",{"s":"services","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3pi1c9fkj7rz0.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ormz212qnjec.js","async":true}]],["$","html",null,{"lang":"en","data-scroll-behavior":"smooth","children":[["$","head",null,{"children":["$","link",null,{"href":"https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap","rel":"stylesheet"}]}],["$","body",null,{"children":["$","$L4",null,{"children":[["$","$L5",null,{}],["$","main",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","div",null,{"className":"page","children":["$","$L7",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":[["$","section",null,{"children":["$","div",null,{"className":"wrap","children":[["$","h2",null,{"children":"Page not found"}],["$","p",null,{"className":"sub","children":"That page doesn't exist."}],["$","$L8",null,{"className":"btn","href":"/","children":"Go to the home page"}]]}]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"className":"cols","children":[["$","div","Explore",{"children":[["$","strong",null,{"children":"Explore"}],[["$","$L8","/",{"href":"/","children":"Home"}],["$","$L8","/about/",{"href":"/about/","children":"About us"}],["$","$L8","/projects/",{"href":"/projects/","children":"Projects"}],["$","$L8","/faq/",{"href":"/faq/","children":"FAQ"}]]]}],["$","div","Properties",{"children":[["$","strong",null,{"children":"Properties"}],[["$","$L8","/properties/flats/",{"href":"/properties/flats/","children":"Flats"}],["$","$L8","/properties/villas/",{"href":"/properties/villas/","children":"Villas"}],["$","$L8","/properties/plots/",{"href":"/properties/plots/","children":"Plots"}],["$","$L8","/properties/commercial/",{"href":"/properties/commercial/","children":"Commercial"}],["$","$L8","/properties/farm/",{"href":"/properties/farm/","children":"Agricultural"}]]]}],["$","div","Help",{"children":[["$","strong",null,{"children":"Help"}],[["$","$L8","/buy-sell/",{"href":"/buy-sell/","children":"Buy / Sell"}],["$","$L8","/services/",{"href":"/services/","children":"Services"}],["$","$L8","/emi/",{"href":"/emi/","children":"EMI calculator"}],["$","$L8","/contact/",{"href":"/contact/","children":"Contact"}]]]}],["$","div","Your list",{"children":[["$","strong",null,{"children":"Your list"}],[["$","$L8","/saved/",{"href":"/saved/","children":"Saved properties"}],["$","$L8","/privacy/",{"href":"/privacy/","children":"Privacy"}],["$","$L8","/terms/",{"href":"/terms/","children":"Terms"}]]]}]]}],"© 2026 LuxeyHomeZ. Property listings shown are samples."]}]}]]}]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Services | LuxeyHomeZ"}],["$","meta","1",{"name":"description","content":"Property to buy, sell and rent in Dehradun."}]]}]}],null]}],null]}],"p":"$@1d","v":null,"s":"$a"}},"u":"$@1e","b":"lWA84BB4-9kFusIUHmGJK"}
+1f:I[97367,["$2"],"OutletBoundary"]
+10:["$","h3",null,{"children":"Investment"}]
+11:["$","p",null,{"children":"Advice on localities and property types for long-term growth and rental income."}]
+12:["$","$Lf","plots",{"children":["$","$L8",null,{"className":"tile","href":"/services/plots/","children":[["$","h3",null,{"children":"Plots and land"}],["$","p",null,{"children":"Township plots and land, with checks before you buy."}]]}]}]
+13:["$","$Lf","commercial",{"children":["$","$L8",null,{"className":"tile","href":"/services/commercial/","children":[["$","h3",null,{"children":"Commercial property"}],["$","p",null,{"children":"Shops, offices and mixed-use space for businesses and investors."}]]}]}]
+14:["$","$Lf","visits",{"children":["$","$L8",null,{"className":"tile","href":"/services/visits/","children":[["$","h3",null,{"children":"Site visits and tours"}],["$","p",null,{"children":"Planned visits around Rajpur Road, Sahastradhara Road, Mussoorie Road and growing areas."}]]}]}]
+15:["$","script","script-0",{"src":"/_next/static/chunks/3j1says4y6xxt.js","async":true}]
+16:["$","$L1f",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+a:300
+20:null
+1e:true
+a:C
+c:"$undefined"
+9:"$undefined"
+1d:"$undefined"
+17:"$undefined"
