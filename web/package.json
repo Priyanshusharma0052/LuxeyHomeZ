@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/copy-php.mjs"
+    "build": "next build && node scripts/copy-php.mjs",
+    "start": "npx serve out"
   },
   "dependencies": {
     "next": "^16.5.3",
