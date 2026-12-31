@@ -16,7 +16,7 @@ export default function Header() {
   );
   return (
     <header><div className="wrap">
-      <Link className="logo" href="/">LuxeyHomeZ</Link>
+      <Link className="logo" href="/"><span className="logoMark">L</span><span>LuxeyHomeZ</span></Link>
       <button id="menu" aria-expanded={open} onClick={() => setOpen(!open)}>Menu</button>
       <nav id="nav" className={open ? 'open' : ''}>
         <A href="/">Home</A><A href="/about/">About us</A>
@@ -25,7 +25,7 @@ export default function Header() {
         <Drop href="/projects/" label="Projects" items={PROJECTS.map((p, i) => [`/projects/${i + 1}/`, p.name])} />
         <A href="/contact/">Contact</A><A href="/saved/">♥ {saved.length}</A>
       </nav>
-      <Link className="btn" href="/contact/">Book a site visit</Link>
+      <Link className="headerCta" href="/contact/">Book a site visit <span>↗</span></Link>
     </div></header>
   );
 }

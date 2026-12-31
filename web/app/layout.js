@@ -20,9 +20,9 @@ export default function Layout({ children }) {
         <SavedProvider>
           <Header />
           <main>{children}</main>
-          <footer><div className="wrap"><div className="cols">
-            {cols.map(([h, links]) => <div key={h}><strong>{h}</strong>{links.map(([u, t]) => <Link key={u} href={u}>{t}</Link>)}</div>)}
-          </div>© 2026 LuxeyHomeZ. Property listings shown are samples.</div></footer>
+          <footer><div className="wrap footerTop"><div className="footerBrand"><Link className="footerLogo" href="/"><span className="logoMark">L</span> LuxeyHomeZ</Link><p>Thoughtful property advice for homes, land and investments across Dehradun.</p><Link className="footerEmail" href="/contact/">Start a conversation <span>↗</span></Link></div><div className="footerCols">
+            {cols.slice(0,3).map(([h, links]) => <div key={h}><strong>{h}</strong>{links.map(([u, t]) => <Link key={u} href={u}>{t}</Link>)}</div>)}
+          </div></div><div className="wrap footerBottom"><span>© 2026 LuxeyHomeZ</span><span>Independent property advisory · Dehradun</span><div><Link href="/privacy/">Privacy</Link><Link href="/terms/">Terms</Link></div></div></footer>
         </SavedProvider>
       </body>
     </html>
