@@ -66,6 +66,20 @@ export const FAQS=[
  ['What should I check during a site visit?','Look at road access, water, power, drainage, light and the neighbours, and ask to see the papers.']
 ];
 
+export const TESTIMONIALS = [
+  {quote:'The shortlist was focused, the site visits were well planned, and every next step was explained clearly.', name:'Aarav & Meera', role:'Demo buyer · Rajpur Road'},
+  {quote:'We needed a commercial space with visibility and parking. The comparison made the decision much easier.', name:'Rohan Mehta', role:'Demo investor · Sahastradhara Road'},
+  {quote:'From the first call to the paperwork checklist, the process felt calm and organised.', name:'Nisha Kapoor', role:'Demo homeowner · Mussoorie Road'}
+];
+export const AREAS = [
+  ['Rajpur Road','Established homes, premium apartments and easy access to the city.'],
+  ['Sahastradhara Road','New townships, plotted communities and hillside living.'],
+  ['Mussoorie Road','Quiet villas, open views and high-end residential addresses.'],
+  ['Haridwar Road','Connected neighbourhoods, family homes and growing investment pockets.'],
+  ['GMS Road','Convenient city living with practical residential and commercial options.'],
+  ['Prem Nagar','Student-friendly rentals, family housing and long-term value.']
+];
+
 export const CATS={residential:['Residential','Residential properties','Flats and villas to live in.'],flats:['Flat','Flats','Apartments to buy or rent. Check the floor, lift, parking and monthly maintenance charge.'],villas:['Villa','Villas','Independent homes with more space. Check the plot title and the approved building plan.'],plots:['Plot','Plots','Land to build on. Check land use, road width and boundary measurements.'],commercial:['Commercial','Commercial properties','Offices and shops. Check permitted use, frontage and parking.'],farm:['Farm','Agricultural properties','Orchards and open acres. Rules on who may buy farm land differ by state, so check first.']};
 
 export const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
